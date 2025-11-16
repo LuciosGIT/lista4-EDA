@@ -1,0 +1,23 @@
+Graph[
+ {
+  A -> B, A -> C,
+  B -> D, B -> E,
+  C -> F,
+  D -> G,
+  E -> G,
+  F -> G
+ },
+ EdgeLabels -> {
+   (A -> B) -> 1,
+   (A -> C) -> 4,
+   (B -> D) -> 2,
+   (B -> E) -> 5,
+   (C -> F) -> 3,
+   (D -> G) -> 6,
+   (E -> G) -> 1,
+   (F -> G) -> 2
+ },
+ VertexLabels -> "Name",
+ GraphLayout -> "LayeredEmbedding",
+ ImageSize -> Large
+]
